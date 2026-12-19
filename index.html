@@ -2,6 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+(function(){try{var k='kt_lang',s=localStorage.getItem(k);
+if(!s){var l=(navigator.languages||[navigator.language||'']).join(',').toLowerCase();
+if(/(^|,)(ru|be|kk|uk)(-|,|$)/.test(l)){location.replace('/ru/'+location.hash);}}}catch(e){}})();
+</script>
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Konstantin Tereshchenko — Racing Driver &amp; Team Director, Spora GT</title>
 <meta name="description" content="Konstantin Tereshchenko (Константин Терещенко) — Russian racing driver and Team Director of Spora GT. Formula Russia and Spanish F3 champion, 24 Hours of Le Mans, GT World Challenge Europe, REC CN Pro class winner 2024–2026.">
@@ -167,7 +173,7 @@ a{color:#F2F0EB}a:hover{color:#FF6B3D}
 </div>
 </section>
 
-<a href="/ru/" hreflang="ru" lang="ru" aria-label="Русская версия" class="glass glass-btn" style="position: fixed; right: 20px; bottom: 20px; z-index: 20; text-decoration: none; font-weight: 600; font-size: 13px; letter-spacing: .08em; padding: 12px 16px; border-radius: 999px">RU</a>
+<a href="/ru/" hreflang="ru" lang="ru" aria-label="Русская версия" onclick="try{localStorage.setItem('kt_lang','ru')}catch(e){}" class="glass glass-btn" style="position: fixed; right: 20px; bottom: 20px; z-index: 20; text-decoration: none; font-weight: 600; font-size: 13px; letter-spacing: .08em; padding: 12px 16px; border-radius: 999px">RU</a>
 <!--/NEW-SECTIONS-->
 
 <section id="contact" style="max-width: 1280px; margin: 0 auto; padding: 96px 32px 64px; display: flex; flex-direction: column; gap: 32px">
